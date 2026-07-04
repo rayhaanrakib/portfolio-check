@@ -1,0 +1,11 @@
+{
+  "heading": "Let's Connect",
+  "email": "rayhaanrakib@gmail.com",
+  "phone": "+88 01540546014",
+  "whatsapp": "+8801540546014",
+  "github": "rayhaanrakib",
+  "githubUrl": "https://github.com/rayhaanrakib",
+  "linkedInUrl": "#",
+  "linkedInUrlNote": "TODO: insert real LinkedIn profile URL",
+  "formNote": "TODO: create a free Web3Forms/Formspree account and set NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY (or NEXT_PUBLIC_FORMSPREE_FORM_ID) in .env.local"
+}

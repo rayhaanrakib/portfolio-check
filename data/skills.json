@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "items": [
+        { "name": "React.js", "icon": "react" },
+        { "name": "JavaScript", "icon": "javascript" },
+        { "name": "HTML", "icon": "html5" },
+        { "name": "CSS", "icon": "css" },
+        { "name": "Tailwind CSS", "icon": "tailwindcss" },
+        { "name": "Bootstrap", "icon": "bootstrap" }
+      ]
+    },
+    {
+      "name": "Backend & Databases",
+      "items": [
+        { "name": "Express.js", "icon": "express" },
+        { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "Firebase", "icon": "firebase" },
+        { "name": "PostgreSQL", "icon": "postgresql" },
+        { "name": "Prisma ORM", "icon": "prisma" },
+        { "name": "NeonDB", "icon": "neon" },
+        { "name": "Supabase", "icon": "supabase" }
+      ]
+    },
+    {
+      "name": "Languages & Concepts",
+      "items": [
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "Object-Oriented Programming", "icon": "oop" }
+      ]
+    },
+    {
+      "name": "CMS & Platforms",
+      "items": [
+        { "name": "WordPress", "icon": "wordpress" },
+        { "name": "Elementor", "icon": "elementor" },
+        { "name": "Shopify", "icon": "shopify" }
+      ]
+    },
+    {
+      "name": "Tools & Software",
+      "items": [
+        { "name": "VS Code", "icon": "vscode" },
+        { "name": "Sublime Text", "icon": "sublime" },
+        { "name": "Figma", "icon": "figma" },
+        { "name": "Framer", "icon": "framer" },
+        { "name": "Microsoft Office", "icon": "office" },
+        { "name": "Google Workspace", "icon": "google" },
+        { "name": "Adobe Photoshop", "icon": "photoshop" },
+        { "name": "Adobe Illustrator", "icon": "illustrator" },
+        { "name": "Adobe XD", "icon": "xd" },
+        { "name": "Adobe Premiere Pro", "icon": "premiere" }
+      ]
+    },
+    {
+      "name": "Soft Skills",
+      "items": [
+        { "name": "Team player" },
+        { "name": "Time estimation" },
+        { "name": "Communication" },
+        { "name": "Problem-solving" },
+        { "name": "Design sense" },
+        { "name": "Active listening" },
+        { "name": "Attention to detail" }
+      ]
+    }
+  ]
+}

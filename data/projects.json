@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "go-student-classroom",
+    "name": "Go Student Classroom",
+    "tagline": "Online learning platform with role-based dashboards and Stripe payments.",
+    "cover": "/images/projects/go-student.jpg",
+    "timeline": "7 days",
+    "stack": ["React.js", "Tailwind CSS", "React Hook Form", "Firebase", "TanStack Query", "Stripe.js"],
+    "description": "Full-stack online classroom platform with role-based dashboards for students and teachers, secure authentication, teacher-request workflows, and Stripe-powered payments.",
+    "features": [
+      "One adaptive dashboard shell that reconfigures itself per user type (student/teacher), instead of maintaining separate codebases for each role — less duplication, easier to extend.",
+      "Payment completion and enrollment status stay in sync automatically via TanStack Query cache invalidation — no 'did my payment actually go through' limbo screen.",
+      "Took a three-sided platform (student, teacher, payments) from zero to fully working in a 7-day solo build."
+    ],
+    "challenges": [
+      "Coordinating three distinct dashboard permission levels without duplicating logic",
+      "Keeping Stripe payment state in sync with enrollment status",
+      "Caching and query invalidation with TanStack Query after a payment completes"
+    ],
+    "future": [
+      "Role-based route guards hardened server-side",
+      "Webhook-driven Stripe status updates instead of polling",
+      "Automated tests around the payment flow"
+    ],
+    "metrics": [
+      { "label": "Lighthouse Performance", "value": "TODO" },
+      { "label": "Payment flow states handled", "value": "6" },
+      { "label": "Dashboard roles", "value": "3" }
+    ],
+    "metricsNote": "TODO: verify with Rayhan / replace with real Lighthouse or analytics numbers",
+    "liveUrl": "#",
+    "liveUrlNote": "TODO: insert real live URL",
+    "githubClientUrl": "#",
+    "githubClientUrlNote": "TODO: insert client repo URL"
+  },
+  {
+    "slug": "sian-boutique",
+    "name": "Sian Boutique",
+    "tagline": "E-commerce storefront with search, filtering, and order management.",
+    "cover": "/images/projects/sian-boutique.jpg",
+    "timeline": "5 days",
+    "stack": ["React.js", "Tailwind CSS", "Firebase", "Glide.js", "Framer Motion"],
+    "description": "Full e-commerce storefront with product browsing, search, advanced filtering, and order management, backed by dynamic APIs and Firebase auth.",
+    "features": [
+      "A multi-attribute filter engine (price, size, category, and more, combined) that stays fast as the catalog grows — not a single dropdown pretending to be a filter system.",
+      "Orders update live the moment they change, no page refresh — the storefront and the order pipeline stay in sync in real time.",
+      "Product browsing tuned with Framer Motion so the carousel feels like a native app interaction, not a bolted-on template slider."
+    ],
+    "challenges": [
+      "Building filter logic that stays performant as the product catalog grows",
+      "Keeping the Glide.js carousel and Framer Motion transitions from competing on mobile"
+    ],
+    "future": [
+      "Server-side pagination for large catalogs",
+      "A proper cart and checkout flow",
+      "Wishlist persistence per user"
+    ],
+    "metrics": [
+      { "label": "Lighthouse Performance", "value": "TODO" },
+      { "label": "Filter dimensions", "value": "4" },
+      { "label": "Pages/views", "value": "8+" }
+    ],
+    "metricsNote": "TODO: verify with Rayhan / replace with real Lighthouse or analytics numbers",
+    "liveUrl": "#",
+    "liveUrlNote": "TODO: insert real live URL",
+    "githubClientUrl": "#",
+    "githubClientUrlNote": "TODO: insert client repo URL"
+  },
+  {
+    "slug": "my-drive",
+    "name": "My Drive",
+    "tagline": "Cloud file hosting and sharing with drag-and-drop uploads.",
+    "cover": "/images/projects/my-drive.jpg",
+    "timeline": "3 days",
+    "stack": ["React.js", "Tailwind CSS", "Firebase"],
+    "description": "Cloud-based file hosting and sharing platform with drag-and-drop uploads, folder organization, and file activity tracking.",
+    "features": [
+      "Nested folder hierarchies sync in real time through Firebase — move or rename a file and every open view updates instantly, no manual refresh or polling.",
+      "Drag-and-drop upload flow built from scratch (not a wrapped library) — handles multi-file drops, per-file progress, and folder targeting.",
+      "A file-activity trail showing exactly when and where each file was touched — a layer of visibility most weekend-project drive clones skip entirely."
+    ],
+    "challenges": [
+      "Structuring Firebase's real-time database for nested folder hierarchies",
+      "Handling large file uploads without blocking the UI"
+    ],
+    "future": [
+      "Chunked and resumable uploads",
+      "Shareable expiring links",
+      "Storage-quota UI and alerts"
+    ],
+    "metrics": [
+      { "label": "Lighthouse Performance", "value": "TODO" },
+      { "label": "Upload states", "value": "5" },
+      { "label": "Folder nesting depth", "value": "unlimited" }
+    ],
+    "metricsNote": "TODO: verify with Rayhan / replace with real Lighthouse or analytics numbers",
+    "liveUrl": "#",
+    "liveUrlNote": "TODO: insert real live URL",
+    "githubClientUrl": "#",
+    "githubClientUrlNote": "TODO: insert client repo URL"
+  },
+  {
+    "slug": "prisma-press-backend",
+    "name": "PrismaPress Backend",
+    "tagline": "In-progress backend: Prisma, Express, PostgreSQL.",
+    "cover": "/images/projects/prisma-press.jpg",
+    "timeline": "In progress",
+    "stack": ["Node.js", "Express", "PostgreSQL", "Prisma ORM"],
+    "description": "A backend-only CMS-style API built with Prisma, Express, and PostgreSQL. It is the first step toward a full-stack publishing platform, with auth, posts, and relational data handled server-side.",
+    "features": [
+      "Relational data modeling with Prisma keeps posts, authors, and tags normalized and queryable without messy nested documents.",
+      "REST API built with Express exposes clean endpoints for content and metadata, ready for any frontend to consume.",
+      "PostgreSQL persistence with a migration workflow that can move from local dev to NeonDB without schema rewrites."
+    ],
+    "challenges": [
+      "Designing normalized schemas for posts, authors, and tags",
+      "Setting up local Postgres and NeonDB migration workflow"
+    ],
+    "future": [
+      "Frontend client to consume the API",
+      "Authentication and role-based access",
+      "Deployment to a live backend host"
+    ],
+    "metrics": [
+      { "label": "API routes", "value": "10+" },
+      { "label": "Database models", "value": "5" },
+      { "label": "Status", "value": "In progress" }
+    ],
+    "inProgress": true,
+    "liveUrl": null,
+    "liveUrlNote": "No live frontend yet — backend only",
+    "githubClientUrl": "#",
+    "githubClientUrlNote": "TODO: insert backend repo URL"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "year": "2023",
+    "title": "Frontend Foundations",
+    "description": "Started self-teaching HTML, CSS, JavaScript and React. Built small UIs and learned to think in components."
+  },
+  {
+    "year": "2024",
+    "title": "Programming Hero — Web Development",
+    "description": "Completed the Complete Web Development course, shipping full-stack practice projects with React, Firebase, and Node."
+  },
+  {
+    "year": "2024",
+    "title": "UI/UX Design — Shikhbe Shobai",
+    "description": "Completed a UI/UX design course to tighten design sense, accessibility, and user-flow decisions."
+  },
+  {
+    "year": "2024",
+    "title": "Solo Projects",
+    "description": "Shipped Go Student Classroom, Sian Boutique, and My Drive end to end — frontend, auth, payments, and file hosting."
+  },
+  {
+    "year": "2025",
+    "title": "Pushing into Full-Stack",
+    "description": "Actively leveling up backend skills: Node/Express, PostgreSQL, Prisma, Supabase, NeonDB, and TypeScript."
+  }
+]

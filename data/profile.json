@@ -1,0 +1,21 @@
+{
+  "name": "Rakibul Islam Rayhan",
+  "designation": "Full-Stack Developer",
+  "tagline": "MERN + PostgreSQL/Prisma. Turning ideas into usable, good-looking web apps.",
+  "phone": "+88 01540546014",
+  "email": "rayhaanrakib@gmail.com",
+  "github": "rayhaanrakib",
+  "githubUrl": "https://github.com/rayhaanrakib",
+  "linkedInUrl": "#",
+  "linkedInUrlNote": "TODO: insert real LinkedIn profile URL",
+  "location": "Bangladesh",
+  "photo": "/images/profile.jpg",
+  "resume": "/resume.pdf",
+  "resumeNote": "TODO: add actual resume.pdf to /public/resume.pdf",
+  "about": {
+    "intro": "I’m a self-taught full-stack developer from Bangladesh.",
+    "journey": "I started with frontend — React, Tailwind, JavaScript — and shipped complete UIs before I knew what a backend route was. After a structured web development course at Programming Hero and a UI/UX design course at Shikhbe Shobai, I began building projects end to end. These days I’m deliberately pushing into backend territory: Node/Express, PostgreSQL, Prisma, Supabase and NeonDB, because I want to own every layer of a product, not just the pixels.",
+    "work": "I enjoy the part of a project where a rough idea becomes something real people can click, type into, and depend on. That means clean interfaces, predictable state, and performance that doesn’t get in the way.",
+    "hobbies": "When I’m not coding I’m usually writing tutorials, recording what I’m learning, or listening to podcasts about product and engineering."
+  }
+}
